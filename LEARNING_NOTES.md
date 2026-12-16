@@ -17,12 +17,16 @@
 
 - `QuickSort`: picks a pivot, moves smaller values to its left and larger to its right, repeats on both sides. Fast on average, not stable.
 - `InsertionSort`: grows a sorted section from the left, inserting each new element in place. Simple, good for small or nearly sorted data.
+- `SelectionSort`: repeatedly finds the smallest remaining value and swaps it into place. Always O(n^2), but makes few swaps.
+- `HeapSort`: turns the array into a max-heap (a tree stored in an array where each parent >= its children), then repeatedly moves the maximum to the end. O(n log n) in every case, no extra memory.
 - `Demo`: a class with `main`, the entry point that makes the code runnable.
 
 ## More concepts
 - `main` method and classpath: how `java -cp target/classes ...Demo` finds and runs a class.
 - Stability: MergeSort and InsertionSort are stable, QuickSort is not.
 - Integer overflow: demonstrated in `MidpointOverflowTest`.
+
+- Heap in an array: for index i, children are at 2i+1 and 2i+2 and the parent is at (i-1)/2.
 
 ## Questions to answer after learning Java
 1. Why is `(low + high) / 2` risky in binary search?
@@ -36,3 +40,5 @@
 ## Revisit later
 - Generic versions (`Comparable<T>`) of these algorithms.
 - Iterative (bottom-up) merge sort.
+8. How is a binary heap stored in an array, and how do you find a node's children?
+9. Why is heap sort O(n log n) even in the worst case, unlike quick sort?

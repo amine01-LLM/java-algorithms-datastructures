@@ -1,16 +1,15 @@
 # Project Status
 
 **Stage:** Core sorting and searching implemented
-**Test status:** 20 tests expected (9 verified passing on 2026-12-13 with mvn test, JDK 21; update after running `mvn test` on day 2)
+**Test status:** 30 tests expected; run `mvn test` and record the result here
 
 ## Completed
 - Maven project, JUnit 5, GitHub Actions CI
 - BinarySearch with tests, plus midpoint overflow demonstration test
-- MergeSort, QuickSort, InsertionSort with tests
+- MergeSort, QuickSort, InsertionSort, SelectionSort, HeapSort with tests
 - Demo class (runnable)
 
 ## Pending
-- Heap sort, selection sort
 - Linked list, stack, queue
 - Trees, graphs, dynamic programming
 - Core Java CLI module (expense tracker)

@@ -12,6 +12,8 @@ Clean, tested Java implementations of classic algorithms and data structures, ea
 | Sorting | `MergeSort` | O(n log n) | O(n) |
 | Sorting | `QuickSort` | O(n log n) avg, O(n^2) worst | O(log n) |
 | Sorting | `InsertionSort` | O(n^2), O(n) if sorted | O(1) extra |
+| Sorting | `SelectionSort` | O(n^2) | O(1) extra |
+| Sorting | `HeapSort` | O(n log n) | O(1) extra |
 
 More are added regularly. See [PROJECT_STATUS.md](PROJECT_STATUS.md).
 
