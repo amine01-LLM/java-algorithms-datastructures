@@ -28,6 +28,12 @@ More are added regularly. See [PROJECT_STATUS.md](PROJECT_STATUS.md).
 mvn test
 ```
 
+## Data structures
+
+| Structure | Operations | Notes |
+|---|---|---|
+| `SinglyLinkedList<T>` | addFirst/addLast/removeFirst O(1); get/contains/remove/reverse O(n) | Generic, iterable, no null elements |
+
 ## Run the demo
 
 ```bash
